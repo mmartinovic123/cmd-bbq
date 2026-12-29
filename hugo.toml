@@ -1,0 +1,23 @@
+baseURL = 'https://cmdbbq.com/'
+languageCode = 'en'
+title = 'CMD BBQ | KCBS Competition BBQ Team'
+enableRobotsTXT = true
+[pagination]
+  pagerSize = 9
+[params]
+  description = 'Three friends. One team. A shared passion for competition barbecue.'
+  tagline = 'Three friends. One fire. No shortcuts.'
+  heroImage = '/images/team-at-work.jpg'
+[menus]
+  [[menus.main]]
+    name = 'The Team'
+    pageRef = '/about'
+    weight = 1
+  [[menus.main]]
+    name = 'Competition'
+    pageRef = '/competition'
+    weight = 2
+  [[menus.main]]
+    name = 'Gallery'
+    pageRef = '/gallery'
+    weight = 3
