@@ -7,7 +7,7 @@ enableRobotsTXT = true
 [params]
   description = 'Three friends. One team. A shared passion for competition barbecue.'
   tagline = 'Three friends. One fire. No shortcuts.'
-  heroImage = '/images/team-at-work.jpg'
+  heroImage = '/IMG-20260712-WA0007.jpg'
 [menus]
   [[menus.main]]
     name = 'The Team'
