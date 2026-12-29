@@ -1,0 +1,9 @@
+<header class="site-header">
+  <a class="brand" href="{{ site.Home.RelPermalink }}" aria-label="CMD BBQ home">
+    <span class="brand-mark">CMD<span class="brand-dot">.</span></span>
+    <span class="brand-sub">BBQ COMPETITION TEAM</span>
+  </a>
+  <nav aria-label="Main navigation">
+    {{ range site.Menus.main }}<a href="{{ .URL }}">{{ .Name }}</a>{{ end }}
+  </nav>
+</header>
