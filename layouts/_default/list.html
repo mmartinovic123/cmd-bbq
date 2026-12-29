@@ -1,0 +1,4 @@
+{{ define "main" }}
+<section class="page-hero"><div class="wrap"><p class="eyebrow red">CMD BBQ · KCBS COMPETITION TEAM</p><h1>{{ .Title | upper }}</h1>{{ with .Params.lead }}<p class="page-lead">{{ . }}</p>{{ end }}</div></section>
+<div class="wrap gallery-page">{{ .Content }}<div class="gallery-grid">{{ range .Params.photos }}<figure><img src="{{ .src }}" alt="{{ .alt }}"><figcaption>{{ .caption }}</figcaption></figure>{{ end }}</div></div>
+{{ end }}
